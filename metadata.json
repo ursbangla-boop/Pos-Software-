@@ -1,0 +1,6 @@
+{
+  "name": "Dokan POS",
+  "description": "Offline-first retail point of sale, inventory, thermal receipt printing, and Android APK packaging app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
